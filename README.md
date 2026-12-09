@@ -36,7 +36,7 @@ Now and then, while idle, Manny focuses: his lens's iris closes in and opens
 again as a glint crosses the glass (0.9 s). He is the Unblinking Eye, so his
 eyes never move, and he holds still while recording. When several Menumon
 mascots are running they take turns, a second apart: Archimedes (Claude
-Usage), Menu Pimp (Mac Daddy), Carol (SoundChain), Iguanamous (VPN & DNS),
+Usage), Menu Pimp (Mac Daddy), Carol (SoundChain), Iguanamous,
 Armonitor (Panes), Volta (Battery Time), Apollo (Apollo Monitor),
 Lumen (KeyLight), then Manny and Gertie (Homestead), counting only the ones
 that are running. Skipped when Reduce Motion is on.
@@ -150,7 +150,7 @@ common **Icon** picker, and cooperative hiding so no icon strands another.
 | [Claude Usage](https://github.com/nicholaspsmith/claude-usage-menubar) | Claude Code plan limits, resets, and live agent sessions |
 | [Apollo Monitor](https://github.com/nicholaspsmith/apollo-monitor-menubar) | Apollo audio-interface monitor level |
 | [Battery Time](https://github.com/nicholaspsmith/battery-time-menubar) | Time remaining, power mode, and 24h usage |
-| [VPN & DNS](https://github.com/nicholaspsmith/vpn-dns-menubar) | An iguana for Mullvad + Tailscale state, with a DNS watcher |
+| [Iguanamous](https://github.com/nicholaspsmith/Iguanamous) | An iguana for Mullvad + Tailscale state, with a DNS watcher |
 | [Mac Daddy](https://github.com/nicholaspsmith/mac-daddy-menubar) | Kills media trackers, trashes stale downloads, reaps hung processes, watches the UA mixer engine, sweats as your process count climbs, and (optionally) a ⌘Space launcher for apps, arithmetic, unit conversions and emoji |
 | [KeyLight](https://github.com/nicholaspsmith/keylight-menubar) | Ctrl+brightness keys remapped to keyboard backlight |
 | [Homestead](https://github.com/nicholaspsmith/home-assistant-menubar) | Home Assistant dashboards and device controls in the menu |
